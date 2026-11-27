@@ -38,7 +38,7 @@ export function Sidebar({ user, workspaces, activeWorkspace, mobile, onClose, on
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[14px] bg-accent text-white shadow-lg shadow-accent/15 ring-1 ring-white/15 ring-inset">
             <Check aria-hidden="true" className="h-5 w-5 stroke-[3]" />
           </span>
-          <span className="text-[22px] tracking-tight">Task<span className="font-medium text-brand">Flow</span></span>
+          <span className="text-[22px] tracking-tight">Task<span className="font-medium text-brand">Flow</span>V2</span>
         </NavLink>
         {mobile && <Button variant="ghost" size="icon" onClick={onClose} aria-label="Close navigation"><X className="h-5 w-5" /></Button>}
       </div>
